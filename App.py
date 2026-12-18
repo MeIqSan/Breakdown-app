@@ -31,3 +31,10 @@ try:
         if prob:
             with st.spinner("AI tengah fikir..."):
                 prompt = "Diagnose breakdown: " + prob
+                res = model.generate_content(prompt)
+                st.write(res.text)
+        else:
+            st.warning("Tulis problem dulu")
+except Exception as e:
+    st.error(f"Sheet belum Publish lagi. Error: {e}")
+    st.info("Pergi Sheet > File > Share > Publish to web > Publish")
