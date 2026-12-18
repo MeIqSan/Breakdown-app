@@ -30,4 +30,4 @@ try:
     if st.button("Diagnose dengan AI"):
         if prob:
             with st.spinner("AI tengah fikir..."):
-                prompt = f"Kamu technician kilang. Bagi Root Cause paling mungkin, apa nak check, dan Counter Action untuk problem ni: {prob}. Jawab dalam Bahasa Melayu ringkas, point form
+                prompt = "Diagnose breakdown: " + prob
