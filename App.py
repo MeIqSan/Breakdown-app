@@ -5,7 +5,7 @@ import google.generativeai as genai
 st.set_page_config(page_title="Breakdown Log", layout="wide")
 st.title("🔧 Breakdown Log - Maintenance")
 
-GEMINI_KEY = "AQ.Ab8RN6K0kBqN2vE4eB7vR3l8dWn0fJ1f6xD2dV5v9oG9hY6rP4lM2nB8vC1xZ9"
+GEMINI_KEY = "AQ.Ab8RN6I34H0zUBxWS8yTnAE8RWqqxSKMk_YxXMkNBZzmnwnUAg"
 genai.configure(api_key=GEMINI_KEY)
 model = genai.GenerativeModel("gemini-1.5-flash")
 
